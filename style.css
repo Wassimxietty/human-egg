@@ -198,7 +198,10 @@ h1,h2{font-family:var(--head);font-weight:400;text-transform:uppercase;margin:0;
 
 /* ---------- question ---------- */
 .question{padding:40px 0 120px;text-align:center;display:grid;justify-items:center;gap:56px}
-.ph.space{width:min(560px,100%);aspect-ratio:4/5;border-radius:16px;border:1px solid var(--line)}
+.question p.art-credit{margin:-36px 0 0;font-family:var(--cond);line-height:1.4;max-width:none;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.art-credit a,.fact a,.copy a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
+.art-credit a:hover,.fact a:hover,.copy a:hover{color:var(--red)}
+.ph.space{width:min(560px,100%);aspect-ratio:1414/2000;border-radius:16px;border:1px solid var(--line)}
 .question p{
   margin:0 auto;max-width:900px;font-family:var(--head);text-transform:uppercase;
   font-size:clamp(38px,5.4vw,72px);line-height:.95;
