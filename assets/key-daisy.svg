@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="h1" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#b3ada4" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h2" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="3.2" stroke="#b3ada4" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="xh" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="0" x2="0" y2="4" stroke="#b3ada4" stroke-width="0.9"/>
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#b3ada4" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="dots" width="4.4" height="4.4" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.05" fill="#b3ada4"/>
+      <circle cx="3.4" cy="3.4" r="0.8" fill="#b3ada4"/>
+    </pattern>
+    <clipPath id="lower"><rect x="-200" y="2" width="1200" height="200"/></clipPath>
+    <clipPath id="shaftc"><rect x="70" y="-9" width="332" height="18" rx="3"/></clipPath>
+    <clipPath id="bowc"><path d="M418,0 a62,52 0 1,0 124,0 a62,52 0 1,0 -124,0 Z M448,0 a32,25 0 1,0 64,0 a32,25 0 1,0 -64,0 Z" clip-rule="evenodd"/></clipPath>
+    <clipPath id="bitc"><path d="M74,9 L74,74 L88,74 L88,60 L99,60 L99,74 L116,74 L116,48 L107,48 L107,35 L116,35 L116,9 Z"/></clipPath>
+    <clipPath id="tagc"><path d="M600,60 q22,0 22,22 l0,92 q0,30 -22,44 q-22,-14 -22,-44 l0,-92 q0,-22 22,-22 Z"/></clipPath>
+    <clipPath id="leafc"><path d="M0,0 q34,-30 78,-8 q-40,26 -78,8 Z"/></clipPath>
+  </defs>
+
+  <g transform="translate(10 352) rotate(-16)" stroke="#b3ada4">
+    <!-- daisy stem, behind the ring -->
+    <path d="M300,-196 C360,-150 430,-60 470,-10 C500,28 540,70 600,96" stroke-width="7"/>
+    <path d="M300,-196 C360,-150 430,-60 470,-10 C500,28 540,70 600,96" stroke="#1a1a1a" stroke-width="3.6"/>
+
+    <!-- shaft -->
+    <rect x="70" y="-9" width="332" height="18" rx="3" stroke-width="2.2"/>
+    <g clip-path="url(#shaftc)"><rect x="60" y="1" width="360" height="12" fill="url(#h2)"/><rect x="60" y="-9" width="360" height="6" fill="url(#h1)" opacity=".55"/></g>
+    <line x1="80" y1="-3" x2="394" y2="-3" stroke-width=".8" opacity=".6"/>
+    <!-- tip -->
+    <circle cx="66" cy="0" r="9" stroke-width="2.2"/>
+    <g clip-path="url(#lower)"><circle cx="66" cy="0" r="8" fill="url(#h2)" stroke="none"/></g>
+    <!-- bit -->
+    <path d="M74,9 L74,74 L88,74 L88,60 L99,60 L99,74 L116,74 L116,48 L107,48 L107,35 L116,35 L116,9 Z" stroke-width="2.2"/>
+    <g clip-path="url(#bitc)"><rect x="70" y="9" width="50" height="70" fill="url(#h1)"/><rect x="100" y="9" width="20" height="70" fill="url(#xh)"/></g>
+    <!-- collars -->
+    <rect x="402" y="-17" width="12" height="34" rx="3" stroke-width="2.2"/>
+    <rect x="402" y="2" width="12" height="15" fill="url(#h2)" stroke="none"/>
+    <rect x="418" y="-13" width="9" height="26" rx="2" stroke-width="2"/>
+    <rect x="418" y="2" width="9" height="11" fill="url(#h2)" stroke="none"/>
+    <!-- bow ring -->
+    <g clip-path="url(#bowc)">
+      <rect x="410" y="-60" width="140" height="120" fill="url(#h1)" opacity=".7"/>
+      <rect x="410" y="6" width="140" height="60" fill="url(#xh)"/>
+    </g>
+    <ellipse cx="480" cy="0" rx="62" ry="52" stroke-width="2.4"/>
+    <ellipse cx="480" cy="0" rx="32" ry="25" stroke-width="2.2"/>
+    <ellipse cx="480" cy="-3" rx="50" ry="40" stroke-width=".8" opacity=".55"/>
+
+    <!-- stem again in front of the lower half of the ring: it is threaded through -->
+    <path d="M492,16 C510,40 545,72 600,96" stroke-width="7"/>
+    <path d="M492,16 C510,40 545,72 600,96" stroke="#1a1a1a" stroke-width="3.6"/>
+    <!-- leaf -->
+    <g transform="translate(392 -104) rotate(-38)">
+      <path d="M0,0 q34,-30 78,-8 q-40,26 -78,8 Z" fill="#1a1a1a" stroke-width="2"/>
+      <g clip-path="url(#leafc)"><rect x="0" y="-4" width="80" height="20" fill="url(#h1)"/></g>
+      <path d="M2,0 q36,-8 72,-8" stroke-width="1"/>
+    </g>
+
+    <!-- fob tag on a small ring -->
+    <ellipse cx="548" cy="30" rx="10" ry="13" stroke-width="2" transform="rotate(-30 548 30)"/>
+    <line x1="556" y1="40" x2="590" y2="64" stroke-width="2"/>
+    <path d="M600,60 q22,0 22,22 l0,92 q0,30 -22,44 q-22,-14 -22,-44 l0,-92 q0,-22 22,-22 Z" fill="#1a1a1a" stroke-width="2.4"/>
+    <g clip-path="url(#tagc)"><rect x="608" y="56" width="20" height="170" fill="url(#h1)"/></g>
+    <circle cx="600" cy="76" r="5" stroke-width="1.8"/>
+    <text x="600" y="168" transform="rotate(90 600 140)" fill="#b3ada4" stroke="none" font-family="Bebas Neue, Oswald, sans-serif" font-size="30" letter-spacing="2" text-anchor="middle">350</text>
+
+    <!-- daisy head -->
+    <g transform="translate(296 -200)">
+      <g id="petals" stroke-width="1.8">
+        <g fill="#1a1a1a">
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(0)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(22.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(45)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(67.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(90)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(112.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(135)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(157.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(180)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(202.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(225)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(247.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(270)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(292.5)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(315)"/>
+          <path d="M0,-12 C-12,-26 -11,-58 0,-64 C11,-58 12,-26 0,-12 Z" transform="rotate(337.5)"/>
+        </g>
+        <!-- midribs + a little shading on the lower petals -->
+        <g stroke-width=".9" opacity=".8">
+          <path d="M0,-18 L0,-54" transform="rotate(0)"/><path d="M0,-18 L0,-54" transform="rotate(22.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(45)"/><path d="M0,-18 L0,-54" transform="rotate(67.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(90)"/><path d="M0,-18 L0,-54" transform="rotate(112.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(135)"/><path d="M0,-18 L0,-54" transform="rotate(157.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(180)"/><path d="M0,-18 L0,-54" transform="rotate(202.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(225)"/><path d="M0,-18 L0,-54" transform="rotate(247.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(270)"/><path d="M0,-18 L0,-54" transform="rotate(292.5)"/>
+          <path d="M0,-18 L0,-54" transform="rotate(315)"/><path d="M0,-18 L0,-54" transform="rotate(337.5)"/>
+        </g>
+        <g stroke-width=".7" opacity=".7">
+          <path d="M-3,-20 L-4,-44 M3,-20 L4,-44" transform="rotate(135)"/>
+          <path d="M-3,-20 L-4,-44 M3,-20 L4,-44" transform="rotate(157.5)"/>
+          <path d="M-3,-20 L-4,-44 M3,-20 L4,-44" transform="rotate(180)"/>
+          <path d="M-3,-20 L-4,-44 M3,-20 L4,-44" transform="rotate(202.5)"/>
+          <path d="M-3,-20 L-4,-44 M3,-20 L4,-44" transform="rotate(225)"/>
+        </g>
+      </g>
+      <circle r="17" fill="#1a1a1a" stroke-width="2.2"/>
+      <circle r="15" fill="url(#dots)" stroke="none"/>
+      <path d="M-15,4 a15,15 0 0,0 30,0" stroke="none" fill="url(#h2)"/>
+    </g>
+  </g>
+</svg>
