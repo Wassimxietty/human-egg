@@ -128,7 +128,7 @@ My email: ${mail}`)}`;
   });
 
   /* ---------- gentle reveal on scroll ---------- */
-  const targets = document.querySelectorAll('.about .lead, .facts > *, .sec-head, .floor, .passage, .question p, .ph.space, .contact .lead, .email-card, .register-wrap, .loop > *');
+  const targets = document.querySelectorAll('.about .lead, .facts > *, .sec-head, .floor, .passage, .question p, .float-book, .contact .lead, .email-card, .register-wrap, .loop > *');
   if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const io = new IntersectionObserver(es => es.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
