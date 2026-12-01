@@ -201,7 +201,7 @@ h1,h2{font-family:var(--head);font-weight:400;text-transform:uppercase;margin:0;
 .question p.art-credit{margin:-36px 0 0;font-family:var(--cond);line-height:1.4;max-width:none;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
 .art-credit a,.fact a,.copy a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
 .art-credit a:hover,.fact a:hover,.copy a:hover{color:var(--red)}
-.ph.space{width:min(560px,100%);aspect-ratio:1414/2000;border-radius:16px;border:1px solid var(--line)}
+.ph.space{width:100%;max-width:1000px;aspect-ratio:2000/1374;box-shadow:0 30px 60px rgba(0,0,0,.55);border-radius:16px;border:1px solid var(--line)}
 .question p{
   margin:0 auto;max-width:900px;font-family:var(--head);text-transform:uppercase;
   font-size:clamp(38px,5.4vw,72px);line-height:.95;
@@ -369,6 +369,7 @@ select option{background:#1b1b1b;color:var(--ink)}
   .passage .ph{max-width:260px}
   .passage-text p{font-size:19px}
   .question{gap:36px}
+  .question p.art-credit{margin-top:-22px}
   .sound{right:12px;bottom:12px;padding:8px 12px}
 
   .chapters{padding:0 0 70px}
